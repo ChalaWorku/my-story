@@ -1,0 +1,17 @@
+{
+  "name": "goota-biography",
+  "version": "1.0.0",
+  "description": "Chala Worku Biography Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000",
+    "dev": "npx http-server -p 3000 -o",
+    "all": "npm start"
+  },
+  "keywords": [
+    "biography",
+    "chala-worku"
+  ],
+  "author": "Chala Worku",
+  "license": "ISC"
+}
